@@ -98,7 +98,8 @@ input,textarea,select{font-family:inherit;font-size:inherit}
 /* ===== CUSTOM CURSOR ===== */
 .cursor-dot{position:fixed;top:0;left:0;width:8px;height:8px;background:var(--primary);border-radius:50%;pointer-events:none;z-index:99998;transition:transform .1s var(--ease);transform:translate(-50%,-50%)}
 .cursor-ring{position:fixed;top:0;left:0;width:35px;height:35px;border:2px solid rgba(var(--primary-rgb),.4);border-radius:50%;pointer-events:none;z-index:99997;transition:transform .15s var(--ease),width .3s,height .3s,border-color .3s;transform:translate(-50%,-50%)}
-.cursor-ring.hover{width:55px;height:55px;border-color:var(--primary)}
+.cursor-ring.hover,.cursor-ring.active{width:55px;height:55px;border-color:var(--primary)}
+.cursor-dot.active{transform:translate(-50%,-50%) scale(1.5)}
 @media(hover:none){.cursor-dot,.cursor-ring{display:none!important}}
 
 /* ===== PRELOADER ===== */
@@ -339,7 +340,7 @@ input,textarea,select{font-family:inherit;font-size:inherit}
 
 /* ===== CONTACT ===== */
 .contact{background:var(--off-white)}
-.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:60px;margin-bottom:60px}
+.contact-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;margin-bottom:60px}
 .contact-info{display:flex;flex-direction:column;gap:20px}
 .contact-card{display:flex;align-items:flex-start;gap:16px;padding:22px;background:var(--white);border-radius:var(--border-radius);transition:var(--transition)}
 .contact-card:hover{box-shadow:var(--shadow-md);transform:translateX(5px)}
@@ -398,6 +399,7 @@ input,textarea,select{font-family:inherit;font-size:inherit}
 .value-card{text-align:center;padding:30px 20px;border-radius:var(--border-radius-lg);background:var(--white);transition:var(--transition);border:1px solid var(--light-gray)}
 .value-card:hover{border-color:var(--primary);box-shadow:var(--shadow-md);transform:translateY(-5px)}
 .value-card i{font-size:2rem;color:var(--primary);margin-bottom:14px}
+.value-card h3{font-family:var(--font-display);font-size:1.05rem;color:var(--charcoal);margin-bottom:6px}
 .value-card h4{font-family:var(--font-display);font-size:1.05rem;color:var(--charcoal);margin-bottom:6px}
 .value-card p{font-size:.82rem;color:var(--gray);line-height:1.6}
 
@@ -407,10 +409,11 @@ input,textarea,select{font-family:inherit;font-size:inherit}
 .faq-item.active{border-color:var(--primary)}
 .faq-question{display:flex;align-items:center;justify-content:space-between;padding:20px 24px;cursor:pointer;font-weight:600;color:var(--charcoal);font-size:.95rem;transition:var(--transition)}
 .faq-question i{font-size:.8rem;color:var(--gray);transition:var(--transition)}
-.faq-item.active .faq-question i{transform:rotate(180deg);color:var(--primary)}
+.faq-item.active .faq-question i{transform:rotate(45deg);color:var(--primary)}
 .faq-item.active .faq-question{color:var(--primary)}
 .faq-answer{max-height:0;overflow:hidden;transition:max-height .4s var(--ease)}
 .faq-answer-inner{padding:0 24px 20px;font-size:.9rem;color:var(--gray);line-height:1.8}
+.faq-answer p{padding:0 24px 20px;font-size:.9rem;color:var(--gray);line-height:1.8;margin:0}
 
 /* ===== INSTAGRAM FEED ===== */
 .insta-section{padding:0;overflow:hidden}
@@ -517,6 +520,9 @@ input,textarea,select{font-family:inherit;font-size:inherit}
 /* ===== TIMELINE CONTENT ===== */
 .timeline-content{width:45%;padding:30px;background:var(--white);border-radius:var(--border-radius-lg);box-shadow:var(--shadow-sm);transition:var(--transition)}
 .timeline-content:hover{box-shadow:var(--shadow-lg)}
+.timeline-content .timeline-year{font-family:var(--font-display);font-size:1.3rem;font-weight:700;color:var(--primary);margin-bottom:8px;display:block}
+.timeline-content h3{font-family:var(--font-display);font-size:1.15rem;color:var(--charcoal);margin-bottom:8px}
+.timeline-content p{font-size:.9rem;color:var(--gray);line-height:1.7}
 
 /* ===== VALUE ICON ===== */
 .value-icon{font-size:2rem;color:var(--primary);margin-bottom:14px}
@@ -573,7 +579,7 @@ input,textarea,select{font-family:inherit;font-size:inherit}
   .timeline::before{left:20px}
   .timeline-item,.timeline-item:nth-child(even){flex-direction:column;align-items:flex-start;padding-left:50px}
   .timeline-dot{left:20px}
-  .timeline-item-content{width:100%}
+  .timeline-item-content,.timeline-content{width:100%}
   .hero h1{font-size:clamp(2rem,8vw,3rem)}
   .menu-controls{flex-direction:column;align-items:stretch}
 }

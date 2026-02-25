@@ -104,12 +104,19 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* ─── PAGE TRANSITION ─── */
   const pageTransition = document.getElementById('pageTransition');
+  // Hide transition overlay on page load
+  if (pageTransition) {
+    pageTransition.style.opacity = '0';
+    setTimeout(() => { pageTransition.style.display = 'none'; }, 500);
+  }
   document.querySelectorAll('a[href]').forEach(link => {
     const href = link.getAttribute('href');
     if (href && href.endsWith('.html') && !href.startsWith('http') && !href.startsWith('#') && !link.hasAttribute('target')) {
       link.addEventListener('click', (e) => {
         e.preventDefault();
         if (pageTransition) {
+          pageTransition.style.display = 'flex';
+          pageTransition.style.opacity = '1';
           pageTransition.classList.add('active');
           setTimeout(() => { window.location.href = href; }, 500);
         } else {
