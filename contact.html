@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | The Artisan Café & Bakery</title>
+  <meta name="description" content="Get in touch, visit us in Koramangala, or send us a message. We'd love to hear from you!" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <div class="page-transition" id="pageTransition"><div class="logo-mark"><i class="fas fa-mug-hot"></i> The Artisan</div></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div id="preloader"><div class="loader"><div class="loader-coffee"><div class="loader-steam"><span></span><span></span><span></span></div></div><p>Almost there...</p></div></div>
+
+  <!-- Navbar -->
+  <nav class="navbar page-nav" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo"><i class="fas fa-mug-hot"></i><span>The Artisan</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="menu.html" class="nav-link">Menu</a></li>
+        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li><a href="contact.html" class="nav-link active">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+        <a href="menu.html" class="btn btn-primary nav-cta">View Menu</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Contact</span></div>
+      <h1>Get In Touch</h1>
+      <p>Have a question, want to book an event, or just say hi? We'd love to hear from you.</p>
+    </div>
+  </section>
+
+  <!-- Contact Info Cards -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-cards">
+        <div class="contact-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="contact-card-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <h3>Visit Us</h3>
+          <p>42, 4th Block, Koramangala</p>
+          <p>Bangalore, Karnataka 560034</p>
+          <a href="https://maps.google.com/?q=Koramangala+Bangalore" target="_blank" rel="noopener" class="contact-card-link">Get Directions <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="contact-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="contact-card-icon"><i class="fas fa-clock"></i></div>
+          <h3>Opening Hours</h3>
+          <p>Mon – Fri: 7:00 AM – 10:00 PM</p>
+          <p>Sat – Sun: 8:00 AM – 11:00 PM</p>
+          <a href="menu.html" class="contact-card-link">View Menu <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="contact-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="contact-card-icon"><i class="fas fa-phone-alt"></i></div>
+          <h3>Call or Message</h3>
+          <p>Phone: +91 98765 43210</p>
+          <p>Email: hello@theartisancafe.in</p>
+          <a href="https://wa.me/919876543210" target="_blank" rel="noopener" class="contact-card-link">WhatsApp Us <i class="fab fa-whatsapp"></i></a>
+        </div>
+        <div class="contact-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="contact-card-icon"><i class="fas fa-share-alt"></i></div>
+          <h3>Follow Us</h3>
+          <div class="contact-social">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+          <a href="https://instagram.com" target="_blank" rel="noopener" class="contact-card-link">@theartisancafe <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form + Map -->
+  <section class="section" style="background:var(--off-white)">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Form -->
+        <div class="contact-form-wrapper" data-aos="fade-right">
+          <p class="section-subtitle" style="justify-content:flex-start"><i class="fas fa-envelope"></i> Send a Message</p>
+          <h3>We'll Get Back to You Soon</h3>
+          <p style="margin-bottom:30px;color:var(--text-light)">Whether it's a reservation, feedback, or a catering inquiry — write to us and we'll respond within 24 hours.</p>
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <input type="text" id="name" placeholder="Your Name *" required />
+                <label for="name">Your Name</label>
+              </div>
+              <div class="form-group">
+                <input type="email" id="email" placeholder="Your Email *" required />
+                <label for="email">Your Email</label>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <input type="tel" id="phone" placeholder="Phone Number" />
+                <label for="phone">Phone Number</label>
+              </div>
+              <div class="form-group">
+                <select id="subject" required>
+                  <option value="" disabled selected>Select Subject *</option>
+                  <option value="general">General Inquiry</option>
+                  <option value="reservation">Table Reservation</option>
+                  <option value="catering">Catering & Events</option>
+                  <option value="feedback">Feedback</option>
+                  <option value="careers">Careers</option>
+                </select>
+                <label for="subject">Subject</label>
+              </div>
+            </div>
+            <div class="form-group">
+              <textarea id="message" rows="5" placeholder="Your Message *" required></textarea>
+              <label for="message">Your Message</label>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg"><i class="fas fa-paper-plane"></i> Send Message</button>
+          </form>
+        </div>
+        <!-- Map -->
+        <div class="contact-map" data-aos="fade-left">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.5953!2d77.6116!3d12.9352!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDU2JzA2LjciTiA3N8KwMzYnNDEuOCJF!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+            width="100%" height="100%" style="border:0;border-radius:20px;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" title="The Artisan Café Map">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-subtitle"><i class="fas fa-question-circle"></i> FAQ</p>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-grid" data-aos="fade-up">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Do you take table reservations?</span>
+            <i class="fas fa-plus"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Yes! You can reserve a table by calling us at +91 98765 43210 or messaging us on WhatsApp. For groups of 8+, advance booking is recommended, especially on weekends.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Do you offer catering for events?</span>
+            <i class="fas fa-plus"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Absolutely! We offer custom catering packages for corporate events, birthday parties, and private gatherings. Contact us with your requirements and we'll create a personalized menu.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Is there parking available?</span>
+            <i class="fas fa-plus"></i>
+          </button>
+          <div class="faq-answer">
+            <p>We have limited street parking available. However, there's a paid parking lot just 50 meters from the café. Two-wheeler parking is available right outside.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Do you have vegan or gluten-free options?</span>
+            <i class="fas fa-plus"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Yes! We have a dedicated section on our menu with vegan and gluten-free options. Our oat milk lattes, vegan muffins, and gluten-free sourdough are customer favorites.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Can I work from the café?</span>
+            <i class="fas fa-plus"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Of course! We have a dedicated co-working zone with power outlets, high-speed Wi-Fi, and comfortable seating. Many remote workers and students call The Artisan their "office away from office."</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Do you offer delivery?</span>
+            <i class="fas fa-plus"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Currently, we're available on Swiggy and Zomato for delivery within a 5 km radius. You can also order directly via WhatsApp for pickup. We're working on online ordering through our website — coming soon!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><i class="fas fa-mug-hot"></i><span>The Artisan</span></a>
+          <p>Freshly roasted coffee, artisan pastries, and warm vibes — your neighborhood's favorite café since 2018.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-links"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="menu.html">Menu</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-links"><h4>Hours</h4><ul><li>Monday – Friday</li><li><strong style="color:#fff">7:00 AM – 10:00 PM</strong></li><li>&nbsp;</li><li>Saturday – Sunday</li><li><strong style="color:#fff">8:00 AM – 11:00 PM</strong></li></ul></div>
+        <div class="footer-newsletter"><h4>Stay Updated</h4><p>Subscribe for exclusive offers and café news.</p><form class="newsletter-form" id="newsletterForm"><input type="email" placeholder="Your email address" required /><button type="submit"><i class="fas fa-arrow-right"></i></button></form></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 The Artisan Café & Bakery. All rights reserved.</p><p>Designed & Built by <strong>Samson Jose</strong> | Future Interns</p></div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

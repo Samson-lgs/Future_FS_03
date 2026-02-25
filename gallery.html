@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | The Artisan Café & Bakery</title>
+  <meta name="description" content="Browse stunning photos of The Artisan Café — our food, ambiance, coffee art, and vibrant community events." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <div class="page-transition" id="pageTransition"><div class="logo-mark"><i class="fas fa-mug-hot"></i> The Artisan</div></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div id="preloader"><div class="loader"><div class="loader-coffee"><div class="loader-steam"><span></span><span></span><span></span></div></div><p>Loading gallery...</p></div></div>
+
+  <!-- Navbar -->
+  <nav class="navbar page-nav" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo"><i class="fas fa-mug-hot"></i><span>The Artisan</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="menu.html" class="nav-link">Menu</a></li>
+        <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+        <a href="menu.html" class="btn btn-primary nav-cta">View Menu</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Gallery</span></div>
+      <h1>Our Gallery</h1>
+      <p>A visual journey through the flavours, ambiance, and community of The Artisan.</p>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="section">
+    <div class="container">
+      <!-- Gallery Filters -->
+      <div class="gallery-filters" data-aos="fade-up">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="food">Food</button>
+        <button class="filter-btn" data-filter="coffee">Coffee</button>
+        <button class="filter-btn" data-filter="ambiance">Ambiance</button>
+        <button class="filter-btn" data-filter="events">Events</button>
+      </div>
+
+      <!-- Masonry Gallery -->
+      <div class="gallery-masonry" id="galleryGrid">
+        <!-- Food -->
+        <div class="gallery-item" data-category="food" data-aos="fade-up">
+          <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=600&h=450&fit=crop" alt="Fluffy Pancakes" loading="lazy" />
+          <div class="gallery-overlay">
+            <span class="gallery-cat">Food</span>
+            <h4>Signature Pancakes</h4>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="food" data-aos="fade-up" data-aos-delay="50">
+          <img src="https://images.unsplash.com/photo-1555507036-ab1f4038024a?w=600&h=800&fit=crop" alt="Butter Croissant" loading="lazy" />
+          <div class="gallery-overlay">
+            <span class="gallery-cat">Food</span>
+            <h4>Butter Croissant</h4>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="food" data-aos="fade-up" data-aos-delay="100">
+          <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=600&h=400&fit=crop" alt="Avocado Toast" loading="lazy" />
+          <div class="gallery-overlay">
+            <span class="gallery-cat">Food</span>
+            <h4>Avocado Toast</h4>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="food" data-aos="fade-up">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&h=600&fit=crop" alt="Chocolate Cake" loading="lazy" />
+          <div class="gallery-overlay">
+            <span class="gallery-cat">Food</span>
+            <h4>Belgian Chocolate Cake</h4>
+          </div>
+        </div>
+
+        <!-- Coffee -->
+        <div class="gallery-item" data-category="coffee" data-aos="fade-up">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&h=600&fit=crop" alt="Coffee Art" loading="lazy" />
+          <div class="gallery-overlay">
+            <span class="gallery-cat">Coffee</span>
+            <h4>Latte Art</h4>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="coffee" data-aos="fade-up" data-aos-delay="50">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&h=800&fit=crop" alt="Espresso" loading="lazy" />
+          <div class="gallery-overlay">
+            <span class="gallery-cat">Coffee</span>
+            <h4>Perfect Espresso</h4>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="coffee" data-aos="fade-up" data-aos-delay="100">
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&h=400&fit=crop" alt="Cold Brew" loading="lazy" />
+          <div class="gallery-overlay">
+            <span class="gallery-cat">Coffee</span>
+            <h4>Signature Cold Brew</h4>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="coffee" data-aos="fade-up">
+          <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=600&h=450&fit=crop" alt="Coffee Beans" loading="lazy" />
+          <div class="gallery-overlay">
+            <span class="gallery-cat">Coffee</span>
+            <h4>Freshly Roasted Beans</h4>
+          </div>
+        </div>
+
+        <!-- Ambiance -->
+        <div class="gallery-item" data-category="ambiance" data-aos="fade-up">
+          <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600&h=450&fit=crop" alt="Café Interior" loading="lazy" />
+          <div class="gallery-overlay">
+            <span class="gallery-cat">Ambiance</span>
+            <h4>Warm Interior</h4>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="ambiance" data-aos="fade-up" data-aos-delay="50">
+          <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=600&h=400&fit=crop" alt="Morning Light" loading="lazy" />
+          <div class="gallery-overlay">
+            <span class="gallery-cat">Ambiance</span>
+            <h4>Morning Vibes</h4>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="ambiance" data-aos="fade-up" data-aos-delay="100">
+          <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=600&h=800&fit=crop" alt="Cozy Corner" loading="lazy" />
+          <div class="gallery-overlay">
+            <span class="gallery-cat">Ambiance</span>
+            <h4>The Cozy Corner</h4>
+          </div>
+        </div>
+
+        <!-- Events -->
+        <div class="gallery-item" data-category="events" data-aos="fade-up">
+          <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=600&h=450&fit=crop" alt="Open Mic Night" loading="lazy" />
+          <div class="gallery-overlay">
+            <span class="gallery-cat">Events</span>
+            <h4>Open Mic Night</h4>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="events" data-aos="fade-up" data-aos-delay="50">
+          <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=600&h=400&fit=crop" alt="Community Gathering" loading="lazy" />
+          <div class="gallery-overlay">
+            <span class="gallery-cat">Events</span>
+            <h4>Community Brunch</h4>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="events" data-aos="fade-up" data-aos-delay="100">
+          <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=600&h=600&fit=crop" alt="Art Exhibition" loading="lazy" />
+          <div class="gallery-overlay">
+            <span class="gallery-cat">Events</span>
+            <h4>Art Exhibition</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-banner">
+    <div class="container cta-content">
+      <div class="cta-text">
+        <p class="cta-subtitle">Share Your Moments</p>
+        <h2>Tag Us @theartisancafe</h2>
+        <p>Post your Artisan moments on Instagram and get featured on our wall!</p>
+      </div>
+      <a href="https://instagram.com" class="btn btn-primary btn-lg" target="_blank" rel="noopener"><i class="fab fa-instagram"></i> Follow on Instagram</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><i class="fas fa-mug-hot"></i><span>The Artisan</span></a>
+          <p>Freshly roasted coffee, artisan pastries, and warm vibes — your neighborhood's favorite café since 2018.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-links"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="menu.html">Menu</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="footer-links"><h4>Hours</h4><ul><li>Monday – Friday</li><li><strong style="color:#fff">7:00 AM – 10:00 PM</strong></li><li>&nbsp;</li><li>Saturday – Sunday</li><li><strong style="color:#fff">8:00 AM – 11:00 PM</strong></li></ul></div>
+        <div class="footer-newsletter"><h4>Stay Updated</h4><p>Subscribe for exclusive offers and café news.</p><form class="newsletter-form" id="newsletterForm"><input type="email" placeholder="Your email address" required /><button type="submit"><i class="fas fa-arrow-right"></i></button></form></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 The Artisan Café & Bakery. All rights reserved.</p><p>Designed & Built by <strong>Samson Jose</strong> | Future Interns</p></div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" aria-label="Close">&times;</button>
+    <button class="lightbox-nav prev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+    <img src="" alt="" id="lightboxImg" />
+    <button class="lightbox-nav next" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
